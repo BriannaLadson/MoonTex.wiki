@@ -10,4 +10,4 @@ MoonTex is designed for games, simulations, and procedural worlds, where moons a
 
 ***
 ## How to Use MoonTex Studio
-* [How to Export All Moon Phases as PNGs](https://github.com/BriannaLadson/MoonTex/wiki/How-to-Export-All-Moon-Phases-as-PNGs)
+* [How to Export All Moon Phases as PNGs](https://github.com/BriannaLadson/MoonTex/wiki/How-to-Export-All-Moon-Phases-as-PNGs-in-MoonTex-Studio)
