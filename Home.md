@@ -7,3 +7,7 @@ MoonTex is designed for games, simulations, and procedural worlds, where moons a
 ***
 ## How to Use MoonTex
 * [How to Generate Moon Textures](https://github.com/BriannaLadson/MoonTex/wiki/How-to-Generate-Moon-Textures)
+
+***
+## How to Use MoonTex Studio
+* [How to Export All Moon Phases as PNGs]()
